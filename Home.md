@@ -1,1 +1,1 @@
-Welcome to the dg wiki!
+The README has most of the good info about the project, but there's a whole history explained in [History of DG](https://github.com/dgattey/dg/wiki/History-of-DG). Check it out for more background.
