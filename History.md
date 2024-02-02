@@ -1,5 +1,6 @@
+A little history of what this site's been through over the years, always meant as a portfolio for my websites/graphic design/apps.
+
 # Wordpress
-### Version < 0
 In ~2011, I started https://dylangattey.com by creating a Wordpress site, mostly to show some of my graphic design/iOS apps, and to have a place to play with online. I used a standard theme, then wrote my own custom theme, but it was cumbersome and hard to edit. When I wanted to tweak styling or content, I had to mess with PHP. Additionally, Wordpress was quite slow and not worth it for a site that didn't change often.
 
 # Angular [with Wordpress]
